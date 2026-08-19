@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quant Trading Dashboard</title>
+    
+    <!-- GOOGLE ANALYTICS (Nhớ thay G-XXXXXXXXXX bằng mã của bạn) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    <!-- KẾT THÚC GOOGLE ANALYTICS -->
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600&display=swap');
+        body { font-family: 'Source Sans Pro', sans-serif; background-color: #FFFFFF; color: #31333F; padding: 2rem 5rem; margin: 0; }
+        h1 { font-weight: 600; font-size: 2.2rem; margin-bottom: 2rem; }
+        h2 { font-weight: 600; font-size: 1.2rem; margin-bottom: 1rem; margin-top: 1.5rem; border-bottom: 2px solid #f0f2f6; padding-bottom: 5px; }
+        
+        .st-columns { display: flex; flex-wrap: wrap; gap: 2rem; margin-bottom: 1rem; }
+        .st-col { flex: 1; min-width: 45%; max-width: 100%; overflow: hidden; }
+        
+        .st-table { width: 100%; border-collapse: collapse; font-size: 14px; border: 1px solid #f0f2f6; }
+        .st-table th, .st-table td { border-bottom: 1px solid #f0f2f6; padding: 8px 10px; text-align: right; }
+        .st-table th { background-color: #f8f9fb; font-weight: 600; color: #31333F; }
+        .st-table th:first-child, .st-table td:first-child { text-align: left; }
+        
+        .ai-alert { background-color: #d1e7dd; color: #0f5132; padding: 1.2rem; border-radius: 0.4rem; margin-bottom: 2rem; font-size: 1.1rem; font-weight: 600; border: 1px solid #badbcc; text-align: center; }
+        
+        .nav-buttons { margin-bottom: 2rem; }
+        .nav-buttons a { padding: 10px 15px; color: white; text-decoration: none; border-radius: 5px; margin-right: 10px; font-weight: 600; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <h1>📈 Hệ thống Giao dịch Định lượng (AI & Econophysics)</h1>
+    
+    <div class="nav-buttons">
+        <a href="dashboard_tong.html" style="background-color: #1f77b4;">🏠 Dashboard Bất Động Sản</a>
+        <a href="ban_do_nhiet_bds.html" style="background-color: #ff7f0e;">🔥 Bản đồ Nhiệt BĐS</a>
+    </div>
+
+    <!-- Thanh Cảnh báo của Hội đồng -->
+    <div class="ai-alert">⚖️ HỘI ĐỒNG ĐỊNH LƯỢNG CHỐT HẠ: Phiên tiếp theo (19/08/2026) giá sẽ TĂNG 🚀 (Tăng: 2 phiếu | Giảm: 1 phiếu)</div>
+    
+    <!-- SECTION MỚI: Bảng lịch sử biểu quyết -->
+    <div class="st-columns">
+        <div class="st-col" style="min-width: 100%;">
+            <h2>Thành tích Biểu quyết Hội Đồng (Voting History - 2 Tuần qua)</h2>
+            
+        <table class="st-table" style="margin-top: 10px; font-size: 13px; text-align: center;">
+            <tr>
+                <th style="text-align: center;">Lúc chạy mô hình</th>
+                <th style="text-align: center;">Dự báo cho phiên</th>
+                <th style="text-align: center;">AI XGBoost</th>
+                <th style="text-align: center;">ARIMA</th>
+                <th style="text-align: center;">GARCH</th>
+                <th style="text-align: center;">HMM</th>
+                <th style="text-align: center;">CHỐT HẠ</th>
+                <th style="text-align: center;">Thực tế</th>
+                <th style="text-align: center;">Đánh giá</th>
+            </tr>
+            
+            <tr>
+                <td>19/08/2026 03:38</td>
+                <td style="color: #1f77b4; font-weight: bold;">19/08/2026</td>
+                <td>GIẢM</td>
+                <td>TĂNG</td>
+                <td>AN TOÀN</td>
+                <td>TĂNG</td>
+                <td style="color: #0f5132; font-weight: bold;">TĂNG 🚀</td>
+                <td>Chưa rõ</td>
+                <td style="color: gray;">⏳ Đang chờ</td>
+            </tr>
+            
+            <tr>
+                <td>18/08/2026 17:43</td>
+                <td style="color: #1f77b4; font-weight: bold;">17/08/2026</td>
+                <td>TĂNG</td>
+                <td>TĂNG</td>
+                <td>AN TOÀN</td>
+                <td>TĂNG</td>
+                <td style="color: #0f5132; font-weight: bold;">TĂNG 🚀</td>
+                <td>TĂNG</td>
+                <td style="color: green; font-weight: bold;">Đúng ✅</td>
+            </tr>
+            
+            <tr>
+                <td>18/08/2026 17:29</td>
+                <td style="color: #1f77b4; font-weight: bold;">17/08/2026</td>
+                <td>TĂNG</td>
+                <td>TĂNG</td>
+                <td>AN TOÀN</td>
+                <td>TĂNG</td>
+                <td style="color: #0f5132; font-weight: bold;">TĂNG 🚀</td>
+                <td>TĂNG</td>
+                <td style="color: green; font-weight: bold;">Đúng ✅</td>
+            </tr>
+            
+            <tr>
+                <td>17/08/2026 04:33</td>
+                <td style="color: #1f77b4; font-weight: bold;">17/08/2026</td>
+                <td>TĂNG</td>
+                <td>TĂNG</td>
+                <td>AN TOÀN</td>
+                <td>TĂNG</td>
+                <td style="color: #0f5132; font-weight: bold;">TĂNG 🚀</td>
+                <td>TĂNG</td>
+                <td style="color: green; font-weight: bold;">Đúng ✅</td>
+            </tr>
+            
+            <tr>
+                <td>17/08/2026 02:53</td>
+                <td style="color: #1f77b4; font-weight: bold;">17/08/2026</td>
+                <td>TĂNG</td>
+                <td>TĂNG</td>
+                <td>AN TOÀN</td>
+                <td>TĂNG</td>
+                <td style="color: #0f5132; font-weight: bold;">TĂNG 🚀</td>
+                <td>TĂNG</td>
+                <td style="color: green; font-weight: bold;">Đúng ✅</td>
+            </tr>
+            
+            <tr>
+                <td>17/08/2026 01:29</td>
+                <td style="color: #1f77b4; font-weight: bold;">17/08/2026</td>
+                <td>TĂNG</td>
+                <td>TĂNG</td>
+                <td>AN TOÀN</td>
+                <td>TĂNG</td>
+                <td style="color: #0f5132; font-weight: bold;">TĂNG 🚀</td>
+                <td>TĂNG</td>
+                <td style="color: green; font-weight: bold;">Đúng ✅</td>
+            </tr>
+            
+            <tr>
+                <td>16/08/2026 04:12</td>
+                <td style="color: #1f77b4; font-weight: bold;">17/08/2026</td>
+                <td>TĂNG</td>
+                <td>TĂNG</td>
+                <td>AN TOÀN</td>
+                <td>TĂNG</td>
+                <td style="color: #0f5132; font-weight: bold;">TĂNG 🚀</td>
+                <td>TĂNG</td>
+                <td style="color: green; font-weight: bold;">Đúng ✅</td>
+            </tr>
+            
+            <tr>
+                <td>16/08/2026 01:32</td>
+                <td style="color: #1f77b4; font-weight: bold;">17/08/2026</td>
+                <td>TĂNG</td>
+                <td>TĂNG</td>
+                <td>AN TOÀN</td>
+                <td>TĂNG</td>
+                <td style="color: #0f5132; font-weight: bold;">TĂNG 🚀</td>
+                <td>TĂNG</td>
+                <td style="color: green; font-weight: bold;">Đúng ✅</td>
+            </tr>
+            
+            <tr>
+                <td>16/08/2026 01:25</td>
+                <td style="color: #1f77b4; font-weight: bold;">17/08/2026</td>
+                <td>TĂNG</td>
+                <td>TĂNG</td>
+                <td>AN TOÀN</td>
+                <td>TĂNG</td>
+                <td style="color: #0f5132; font-weight: bold;">TĂNG 🚀</td>
+                <td>TĂNG</td>
+                <td style="color: green; font-weight: bold;">Đúng ✅</td>
+            </tr>
+            
+            <tr>
+                <td>15/08/2026 04:41</td>
+                <td style="color: #1f77b4; font-weight: bold;">17/08/2026</td>
+                <td>TĂNG</td>
+                <td>TĂNG</td>
+                <td>AN TOÀN</td>
+                <td>TĂNG</td>
+                <td style="color: #0f5132; font-weight: bold;">TĂNG 🚀</td>
+                <td>TĂNG</td>
+                <td style="color: green; font-weight: bold;">Đúng ✅</td>
+            </tr>
+            
+        </table>
+        
+        </div>
+    </div>
+    
+    <div class="st-columns">
+        <div class="st-col">
+            <h2>1. Động lượng Giá Cổ Phiếu (AAPL)</h2>
+            <div style="height:400px; width:100%;">                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.6.0.min.js" integrity="sha256-QaOVwtVY0T02VaHrr6pnoHLCwayMJp4O5n4YyaE3rJk=" crossorigin="anonymous"></script>                <div id="7bb438c5-1ba1-47c3-928f-0b1294d544b3" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("7bb438c5-1ba1-47c3-928f-0b1294d544b3")) {                    Plotly.newPlot(                        "7bb438c5-1ba1-47c3-928f-0b1294d544b3",                        [{"line":{"color":"#1f77b4","width":2},"mode":"lines","x":["2025-08-20T00:00:00.000000000","2025-08-21T00:00:00.000000000","2025-08-22T00:00:00.000000000","2025-08-25T00:00:00.000000000","2025-08-26T00:00:00.000000000","2025-08-27T00:00:00.000000000","2025-08-28T00:00:00.000000000","2025-08-29T00:00:00.000000000","2025-09-02T00:00:00.000000000","2025-09-03T00:00:00.000000000","2025-09-04T00:00:00.000000000","2025-09-05T00:00:00.000000000","2025-09-08T00:00:00.000000000","2025-09-09T00:00:00.000000000","2025-09-10T00:00:00.000000000","2025-09-11T00:00:00.000000000","2025-09-12T00:00:00.000000000","2025-09-15T00:00:00.000000000","2025-09-16T00:00:00.000000000","2025-09-17T00:00:00.000000000","2025-09-18T00:00:00.000000000","2025-09-19T00:00:00.000000000","2025-09-22T00:00:00.000000000","2025-09-23T00:00:00.000000000","2025-09-24T00:00:00.000000000","2025-09-25T00:00:00.000000000","2025-09-26T00:00:00.000000000","2025-09-29T00:00:00.000000000","2025-09-30T00:00:00.000000000","2025-10-01T00:00:00.000000000","2025-10-02T00:00:00.000000000","2025-10-03T00:00:00.000000000","2025-10-06T00:00:00.000000000","2025-10-07T00:00:00.000000000","2025-10-08T00:00:00.000000000","2025-10-09T00:00:00.000000000","2025-10-10T00:00:00.000000000","2025-10-13T00:00:00.000000000","2025-10-14T00:00:00.000000000","2025-10-15T00:00:00.000000000","2025-10-16T00:00:00.000000000","2025-10-17T00:00:00.000000000","2025-10-20T00:00:00.000000000","2025-10-21T00:00:00.000000000","2025-10-22T00:00:00.000000000","2025-10-23T00:00:00.000000000","2025-10-24T00:00:00.000000000","2025-10-27T00:00:00.000000000","2025-10-28T00:00:00.000000000","2025-10-29T00:00:00.000000000","2025-10-30T00:00:00.000000000","2025-10-31T00:00:00.000000000","2025-11-03T00:00:00.000000000","2025-11-04T00:00:00.000000000","2025-11-05T00:00:00.000000000","2025-11-06T00:00:00.000000000","2025-11-07T00:00:00.000000000","2025-11-10T00:00:00.000000000","2025-11-11T00:00:00.000000000","2025-11-12T00:00:00.000000000","2025-11-13T00:00:00.000000000","2025-11-14T00:00:00.000000000","2025-11-17T00:00:00.000000000","2025-11-18T00:00:00.000000000","2025-11-19T00:00:00.000000000","2025-11-20T00:00:00.000000000","2025-11-21T00:00:00.000000000","2025-11-24T00:00:00.000000000","2025-11-25T00:00:00.000000000","2025-11-26T00:00:00.000000000","2025-11-28T00:00:00.000000000","2025-12-01T00:00:00.000000000","2025-12-02T00:00:00.000000000","2025-12-03T00:00:00.000000000","2025-12-04T00:00:00.000000000","2025-12-05T00:00:00.000000000","2025-12-08T00:00:00.000000000","2025-12-09T00:00:00.000000000","2025-12-10T00:00:00.000000000","2025-12-11T00:00:00.000000000","2025-12-12T00:00:00.000000000","2025-12-15T00:00:00.000000000","2025-12-16T00:00:00.000000000","2025-12-17T00:00:00.000000000","2025-12-18T00:00:00.000000000","2025-12-19T00:00:00.000000000","2025-12-22T00:00:00.000000000","2025-12-23T00:00:00.000000000","2025-12-24T00:00:00.000000000","2025-12-26T00:00:00.000000000","2025-12-29T00:00:00.000000000","2025-12-30T00:00:00.000000000","2025-12-31T00:00:00.000000000","2026-01-02T00:00:00.000000000","2026-01-05T00:00:00.000000000","2026-01-06T00:00:00.000000000","2026-01-07T00:00:00.000000000","2026-01-08T00:00:00.000000000","2026-01-09T00:00:00.000000000","2026-01-12T00:00:00.000000000","2026-01-13T00:00:00.000000000","2026-01-14T00:00:00.000000000","2026-01-15T00:00:00.000000000","2026-01-16T00:00:00.000000000","2026-01-20T00:00:00.000000000","2026-01-21T00:00:00.000000000","2026-01-22T00:00:00.000000000","2026-01-23T00:00:00.000000000","2026-01-26T00:00:00.000000000","2026-01-27T00:00:00.000000000","2026-01-28T00:00:00.000000000","2026-01-29T00:00:00.000000000","2026-01-30T00:00:00.000000000","2026-02-02T00:00:00.000000000","2026-02-03T00:00:00.000000000","2026-02-04T00:00:00.000000000","2026-02-05T00:00:00.000000000","2026-02-06T00:00:00.000000000","2026-02-09T00:00:00.000000000","2026-02-10T00:00:00.000000000","2026-02-11T00:00:00.000000000","2026-02-12T00:00:00.000000000","2026-02-13T00:00:00.000000000","2026-02-17T00:00:00.000000000","2026-02-18T00:00:00.000000000","2026-02-19T00:00:00.000000000","2026-02-20T00:00:00.000000000","2026-02-23T00:00:00.000000000","2026-02-24T00:00:00.000000000","2026-02-25T00:00:00.000000000","2026-02-26T00:00:00.000000000","2026-02-27T00:00:00.000000000","2026-03-02T00:00:00.000000000","2026-03-03T00:00:00.000000000","2026-03-04T00:00:00.000000000","2026-03-05T00:00:00.000000000","2026-03-06T00:00:00.000000000","2026-03-09T00:00:00.000000000","2026-03-10T00:00:00.000000000","2026-03-11T00:00:00.000000000","2026-03-12T00:00:00.000000000","2026-03-13T00:00:00.000000000","2026-03-16T00:00:00.000000000","2026-03-17T00:00:00.000000000","2026-03-18T00:00:00.000000000","2026-03-19T00:00:00.000000000","2026-03-20T00:00:00.000000000","2026-03-23T00:00:00.000000000","2026-03-24T00:00:00.000000000","2026-03-25T00:00:00.000000000","2026-03-26T00:00:00.000000000","2026-03-27T00:00:00.000000000","2026-03-30T00:00:00.000000000","2026-03-31T00:00:00.000000000","2026-04-01T00:00:00.000000000","2026-04-02T00:00:00.000000000","2026-04-06T00:00:00.000000000","2026-04-07T00:00:00.000000000","2026-04-08T00:00:00.000000000","2026-04-09T00:00:00.000000000","2026-04-10T00:00:00.000000000","2026-04-13T00:00:00.000000000","2026-04-14T00:00:00.000000000","2026-04-15T00:00:00.000000000","2026-04-16T00:00:00.000000000","2026-04-17T00:00:00.000000000","2026-04-20T00:00:00.000000000","2026-04-21T00:00:00.000000000","2026-04-22T00:00:00.000000000","2026-04-23T00:00:00.000000000","2026-04-24T00:00:00.000000000","2026-04-27T00:00:00.000000000","2026-04-28T00:00:00.000000000","2026-04-29T00:00:00.000000000","2026-04-30T00:00:00.000000000","2026-05-01T00:00:00.000000000","2026-05-04T00:00:00.000000000","2026-05-05T00:00:00.000000000","2026-05-06T00:00:00.000000000","2026-05-07T00:00:00.000000000","2026-05-08T00:00:00.000000000","2026-05-11T00:00:00.000000000","2026-05-12T00:00:00.000000000","2026-05-13T00:00:00.000000000","2026-05-14T00:00:00.000000000","2026-05-15T00:00:00.000000000","2026-05-18T00:00:00.000000000","2026-05-19T00:00:00.000000000","2026-05-20T00:00:00.000000000","2026-05-21T00:00:00.000000000","2026-05-22T00:00:00.000000000","2026-05-26T00:00:00.000000000","2026-05-27T00:00:00.000000000","2026-05-28T00:00:00.000000000","2026-05-29T00:00:00.000000000","2026-06-01T00:00:00.000000000","2026-06-02T00:00:00.000000000","2026-06-03T00:00:00.000000000","2026-06-04T00:00:00.000000000","2026-06-05T00:00:00.000000000","2026-06-08T00:00:00.000000000","2026-06-09T00:00:00.000000000","2026-06-10T00:00:00.000000000","2026-06-11T00:00:00.000000000","2026-06-12T00:00:00.000000000","2026-06-15T00:00:00.000000000","2026-06-16T00:00:00.000000000","2026-06-17T00:00:00.000000000","2026-06-18T00:00:00.000000000","2026-06-22T00:00:00.000000000","2026-06-23T00:00:00.000000000","2026-06-24T00:00:00.000000000","2026-06-25T00:00:00.000000000","2026-06-26T00:00:00.000000000","2026-06-29T00:00:00.000000000","2026-06-30T00:00:00.000000000","2026-07-01T00:00:00.000000000","2026-07-02T00:00:00.000000000","2026-07-06T00:00:00.000000000","2026-07-07T00:00:00.000000000","2026-07-08T00:00:00.000000000","2026-07-09T00:00:00.000000000","2026-07-10T00:00:00.000000000","2026-07-13T00:00:00.000000000","2026-07-14T00:00:00.000000000","2026-07-15T00:00:00.000000000","2026-07-16T00:00:00.000000000","2026-07-17T00:00:00.000000000","2026-07-20T00:00:00.000000000","2026-07-21T00:00:00.000000000","2026-07-22T00:00:00.000000000","2026-07-23T00:00:00.000000000","2026-07-24T00:00:00.000000000","2026-07-27T00:00:00.000000000","2026-07-28T00:00:00.000000000","2026-07-29T00:00:00.000000000","2026-07-30T00:00:00.000000000","2026-07-31T00:00:00.000000000","2026-08-03T00:00:00.000000000","2026-08-04T00:00:00.000000000","2026-08-05T00:00:00.000000000","2026-08-06T00:00:00.000000000","2026-08-07T00:00:00.000000000","2026-08-10T00:00:00.000000000","2026-08-11T00:00:00.000000000","2026-08-12T00:00:00.000000000","2026-08-13T00:00:00.000000000","2026-08-14T00:00:00.000000000","2026-08-17T00:00:00.000000000","2026-08-18T00:00:00.000000000"],"y":{"dtype":"f8","bdata":"AAAAwLMlbEAAAAAAUAJsQAAAAAB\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"},"type":"scatter"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"}}},"margin":{"l":10,"r":10,"t":10,"b":10},"xaxis":{"showgrid":true,"gridcolor":"#f0f2f6"},"yaxis":{"showgrid":true,"gridcolor":"#f0f2f6"},"autosize":true,"paper_bgcolor":"rgba(0,0,0,0)","plot_bgcolor":"rgba(0,0,0,0)"},                        {"responsive": true}                    )                };            </script>        </div>
+        </div>
+        <div class="st-col">
+            <h2>2. Phát hiện Chuyển pha (Z-Score > 3)</h2>
+            <table border="1" class="dataframe st-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Date</th>
+      <th>Close</th>
+      <th>Log_Return</th>
+      <th>Z_Score</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-02-12 00:00:00</td>
+      <td>261.2638</td>
+      <td>-0.0513</td>
+      <td>-3.3155</td>
+    </tr>
+    <tr>
+      <td>2026-06-25 00:00:00</td>
+      <td>274.9129</td>
+      <td>-0.0631</td>
+      <td>-4.0646</td>
+    </tr>
+    <tr>
+      <td>2026-07-31 00:00:00</td>
+      <td>308.6438</td>
+      <td>-0.0764</td>
+      <td>-4.9020</td>
+    </tr>
+  </tbody>
+</table>
+        </div>
+    </div>
+    
+    <div class="st-columns">
+        <div class="st-col">
+            <h2>3. Trạng thái Dữ liệu & Vật lý Kinh tế</h2>
+            
+        <table class="st-table" style="margin-top: 10px;">
+            <tr><th>Kiểm tra Dữ liệu (Check Data)</th><th>Trạng thái</th></tr>
+            <tr><td>Bản ghi mới nhất</td><td>2026-08-18</td></tr>
+            <tr><td>Giá đóng cửa gần nhất</td><td><strong style="color: #1f77b4;">310.0299987792969 USD</strong></td></tr>
+        </table>
+        
+            
+        <table class="st-table" style="margin-top: 10px;">
+            <tr><th>Vật lý Kinh tế (Econophysics)</th><th>Giá trị</th></tr>
+            <tr><td>Giá trị kỳ vọng (Mu)</td><td>0.001199</td></tr>
+            <tr><td>Độ biến động (Sigma)</td><td>0.015827</td></tr>
+            <tr><td>Tổng số điểm dị thường</td><td><strong style="color: red;">3 điểm</strong></td></tr>
+        </table>
+        
+        </div>
+        
+        <div class="st-col">
+            <h2>4. Hiệu suất Thuật toán AI (Backtest)</h2>
+            
+        <table class="st-table">
+            <tr><th>Chỉ số Backtest</th><th>Kết quả</th></tr>
+            <tr><td>Lợi nhuận ròng</td><td><strong style="color: green;">40.84 USD</strong></td></tr>
+            <tr><td>Tỷ lệ thắng (Win Rate)</td><td>80.0%</td></tr>
+            <tr><td>Sụt giảm tối đa (Max Drawdown)</td><td>0.16%</td></tr>
+        </table>
+        
+        </div>
+    </div>
+</body>
+</html>
